@@ -1,0 +1,103 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>elimentario - Каталог</title>
+    <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@600&family=Playfair+Display:wght@700&display=swap" rel="stylesheet">
+    <style>
+        body { 
+            font-family: Arial, sans-serif; 
+            margin: 0; 
+            padding: 0; 
+            background: #faf7f2; /* Кремовый фон */
+            text-align: center; 
+        }
+        
+        .logo {
+            position: absolute;
+            top: 20px;
+            left: 30px;
+            font-family: 'Playfair Display', serif;
+            font-size: 32px;
+            font-weight: 700;
+            color: #7a1f2b; /* Бордовый */
+            letter-spacing: 2px;
+            text-transform: lowercase;
+            z-index: 100;
+        }
+        
+        h1 { 
+            padding-top: 100px; 
+            color: #4a3728; /* Темно-коричневый */
+            font-size: 28px; 
+        }
+        
+        .nav { 
+            margin-bottom: 20px; 
+            margin-top: 80px; 
+        }
+        .nav a { 
+            margin: 0 15px; 
+            text-decoration: none; 
+            color: #7a1f2b; /* Бордовый */
+            font-weight: bold; 
+        }
+        .nav a:hover {
+            color: #8b1e3f; /* Светлее бордовый при наведении */
+        }
+        
+        .products { display: flex; justify-content: center; gap: 20px; padding: 20px; flex-wrap: wrap; }
+        
+        .product-card { 
+            background: white; 
+            border-radius: 10px; 
+            box-shadow: 0 4px 6px rgba(139, 30, 63, 0.1);
+            width: 250px; 
+            text-decoration: none; 
+            color: #4a3728;
+            transition: transform 0.2s; 
+        }
+        .product-card:hover { 
+            transform: translateY(-5px); 
+            box-shadow: 0 6px 12px rgba(139, 30, 63, 0.2);
+        }
+        .product-card img { 
+            width: 100%; 
+            border-radius: 10px 10px 0 0; 
+        }
+        .product-card h3 { 
+            padding: 15px; 
+            margin: 0; 
+            font-size: 18px; 
+            color: #6b4423; /* Коричневый */
+        }
+    </style>
+</head>
+<body>
+
+    <div class="logo">elimentario</div>
+
+    <div class="nav">
+        <a href="index.html">Главная</a>
+        <a href="catalog.html">Каталог</a>
+    </div>
+
+    <h1>Наш Каталог</h1>
+
+    <div class="products">
+        <a href="product1.html" class="product-card">
+            <img src="prod1.jpg" alt="Чехол">
+            <h3>Чехол на iPhone</h3>
+        </a>
+        <a href="product2.html" class="product-card">
+            <img src="prod2.jpg" alt="Дипломат">
+            <h3>Дипломат</h3>
+        </a>
+        <a href="product3.html" class="product-card">
+            <img src="prod3.jpg" alt="Худи">
+            <h3>Худи CEO</h3>
+        </a>
+    </div>
+</body>
+</html>
